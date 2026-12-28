@@ -7,6 +7,7 @@ Il discente affronta otto missioni ambientate in un nido inventato, dall'accogli
 
 | File | A cosa serve |
 |---|---|
+| `docs/index.html` | Demo per GitHub Pages: si gioca, ma i risultati non vengono registrati |
 | `opi/index.html` | L'applicativo completo, immagini comprese |
 | `opi/invia.php` | Riceve i risultati e li aggiunge al registro |
 | `opi/risultati.php` | Pagina del docente, con password e scaricamento per Excel |
@@ -21,7 +22,7 @@ Serve uno spazio web con PHP 7 o successivo. Non serve un database.
 3. Carica la cartella `opi` sul sito, via FTP o dal pannello dell'hosting.
 4. Completa una missione di prova e controlla che compaia in `opi/risultati.php`.
 
-GitHub Pages non esegue PHP: lì le simulazioni si aprono, ma i risultati non vengono registrati.
+GitHub Pages non esegue PHP: per questo la demo in `docs` funziona senza registrare i risultati. Per la classe serve la cartella `opi` su un hosting con PHP.
 
 ## Da non pubblicare
 
