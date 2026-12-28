@@ -1,0 +1,6 @@
+# Password del docente
+config.php
+
+# Nomi e risposte dei discenti
+dati/
+*.csv
